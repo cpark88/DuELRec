@@ -81,3 +81,18 @@ bash train_amazon.sh
 `train_amazon.sh` launches via `torchrun --nproc_per_node=2`; set it to the number of GPUs you have.
 Training is followed by a distributed leave-one-out evaluation that reports HIT/NDCG@{1,5,10} and MRR,
 both overall and per domain.
+
+---
+
+## 📝 Citation
+
+If you find this work useful for your research, please cite our paper:
+
+```bibtex
+@article{yun2026dual,
+  title={A Dual-Expert Strategy Integrating LLMs to Mitigate Negative Transfer in Cross-Domain Sequential Recommendation},
+  author={Yun, Hyeongjun and Song, Kihyuk and Choo, Jaegul and Park, Chung},
+  journal={arXiv preprint arXiv:2608.23131},
+  year={2026}
+}
+```
